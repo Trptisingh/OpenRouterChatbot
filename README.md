@@ -1,12 +1,6 @@
 # 🚀 OpenRouter AI Chatbot
 
 A **smart AI chatbot** powered by **OpenRouter AI**, enabling **real-time conversations** between users and AI.
-
-**Built With:** HTML, CSS, JavaScript, Node.js, Express
-Perfect! I’ll provide a **professional version of your Badges section** with **clickable links** for all the technologies used so anyone can navigate to the official pages.
-
-Here’s the updated **Badges section** for your README:
-
 ---
 
 ## 🏷 Technologies Used
@@ -18,14 +12,6 @@ Here’s the updated **Badges section** for your README:
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge\&logo=express\&logoColor=white)](https://expressjs.com/)
 [![CORS](https://img.shields.io/badge/CORS-FF6F61?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)
-
----
-
-✅ Each badge is now **clickable** and points to the **official website/documentation** of the technology.
-
-If you want, I can **replace your current Badges section** in the README with this and **also reformat the README** so all badges are aligned neatly at the top or bottom for a **clean, professional look**.
-
-Do you want me to do that next?
 
 ---
 
@@ -157,7 +143,7 @@ node server.js
 
 ## 📌 Summary
 
-This project provides a **professional, production-ready AI chatbot** using **OpenRouter AI**, with:
+This project provides a **production-ready AI chatbot** using **OpenRouter AI**, with:
 
 * Clean architecture for frontend-backend communication
 * Secure API integration
